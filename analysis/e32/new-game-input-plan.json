@@ -1,0 +1,25 @@
+{
+  "counting": "tick调用前的0基frame索引，down后下一tick释放",
+  "unicorn_verified_plan": [
+    {"frame": 120, "key": 17, "down": true}, {"frame": 121, "key": 17, "down": false},
+    {"frame": 180, "key": 19, "down": true}, {"frame": 181, "key": 19, "down": false},
+    {"frame": 270, "key": 15, "down": true}, {"frame": 271, "key": 15, "down": false},
+    {"frame": 272, "key": 16, "down": true}, {"frame": 273, "key": 16, "down": false},
+    {"frame": 274, "key": 16, "down": true}, {"frame": 275, "key": 16, "down": false},
+    {"frame": 276, "key": 17, "down": true}, {"frame": 277, "key": 17, "down": false},
+    {"frame": 396, "key": 17, "down": true}, {"frame": 397, "key": 17, "down": false}
+  ],
+  "unicorn_result": {
+    "frame_count": 516,
+    "map": 1,
+    "room": 1001,
+    "world_active": 1,
+    "world_background": 0,
+    "sha256": "5f2274351495ada7202ceb0671ce9a8d18b7c1b4dc897c5e543aa6887e4401a76",
+    "history": "playing-probe/interactive-history.json",
+    "screenshot": "new-game-dialogue-frame636.png"
+  },
+  "native_runtime_difference": "共用Runtime/QEMU已验证其fresh config在269帧默认红色NEW_GAME，省去270至275的导航，仅120/180/276/396输入即可累计516帧进入同场景。应以mainmenu selection字段确认默认项。",
+  "dialogue_progress": "首剧情场景开始后每20帧按17一次，实测连续6次完成师徒首轮对话，随后操作教程会出现。",
+  "timing": "Unicorn微秒时钟由原sleep调用补齐，每tick约58823us，17fps。原生Runtime真实单调时钟可能使菜单默认选项的到达时机不同。"
+}

@@ -1,0 +1,52 @@
+{
+  "tick_origin": 0,
+  "input_phase": "before_Runtime.frame",
+  "description": "共用 Runtime 菜单默认已选 NEW GAME，省去导航校准，按松开边沿确认声音、新游戏和难度。 删除 frame 180/181 的 key 19(F4) 来做 640x480 触发路径对照。",
+  "keys": [
+    {
+      "frame": 120,
+      "key": 17,
+      "down": true
+    },
+    {
+      "frame": 121,
+      "key": 17,
+      "down": false
+    },
+    {
+      "frame": 276,
+      "key": 17,
+      "down": true
+    },
+    {
+      "frame": 277,
+      "key": 17,
+      "down": false
+    },
+    {
+      "frame": 396,
+      "key": 17,
+      "down": true
+    },
+    {
+      "frame": 397,
+      "key": 17,
+      "down": false
+    }
+  ],
+  "capture_frames": [
+    0,
+    119,
+    121,
+    179,
+    181,
+    269,
+    271,
+    273,
+    275,
+    277,
+    395,
+    397,
+    515
+  ]
+}

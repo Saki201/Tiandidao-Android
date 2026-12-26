@@ -1,0 +1,18 @@
+#pragma once
+#include <stdint.h>
+#include <stddef.h>
+#include <SDL3/SDL.h>
+void port_log(const char *format, ...);
+bool port_initialize_logging();
+void port_set_e32_render_size(uint32_t width, uint32_t height);
+void *compat_symbol(const char *name);
+void *port_dlopen(const char *name, int flags);
+void *port_dlsym(void *handle, const char *name);
+void port_patch(uintptr_t address, const void *target);
+bool install_platform_hooks();
+bool install_tiandidao_compat();
+extern "C" void port_gl_viewport(int x,int y,int w,int h);
+bool load_engine(const char *path);
+void initialize_engine();
+int run_engine(int argc, char **argv);
+extern SDL_Window *port_window;
